@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jeu de Songo - Local</title>
+    <link rel="stylesheet" href="styleSongo.css">
+</head>
+<body>
+
+    <div class="game-container">
+        <h1>Le Jeu de Songo</h1>
+        
+        <div id="status-panel">
+            <span id="turn-indicator">Tour : <strong id="current-player">Joueur 1</strong></span>
+        </div>
+
+        <div class="songo-board">
+            <div class="storehouse" id="store-j2">
+                <h3>J2</h3>
+                <div class="pebbles-count" id="score-j2">0</div>
+                <p>Points</p>
+            </div>
+
+            <div class="rows-container">
+                <div class="board-row row-j2">
+                    <div class="pit" data-index="13"></div>
+                    <div class="pit" data-index="12"></div>
+                    <div class="pit" data-index="11"></div>
+                    <div class="pit" data-index="10"></div>
+                    <div class="pit" data-index="9"></div>
+                    <div class="pit" data-index="8"></div>
+                    <div class="pit" data-index="7"></div>
+                </div>
+
+                <div class="board-row row-j1">
+                    <div class="pit" data-index="0"></div>
+                    <div class="pit" data-index="1"></div>
+                    <div class="pit" data-index="2"></div>
+                    <div class="pit" data-index="3"></div>
+                    <div class="pit" data-index="4"></div>
+                    <div class="pit" data-index="5"></div>
+                    <div class="pit" data-index="6"></div>
+                </div>
+            </div>
+
+            <div class="storehouse" id="store-j1">
+                <h3>J1</h3>
+                <div class="pebbles-count" id="score-j1">0</div>
+                <p>Points</p>
+            </div>
+        </div>
+
+        <button id="reset-btn">Recommencer la partie</button>
+    </div>
+
+    <script src="scriptSongo.js"></script>
+</body>
+</html>
